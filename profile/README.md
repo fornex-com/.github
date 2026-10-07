@@ -1,23 +1,22 @@
 ## Hi there 👋
 
-Fornex Cloud
-
+Services:
 + Cloud Servers (VPS)
-+ Virtual Shared Hosting
 + Dedicated servers 
 + VPN
 + Colocation
++ S3
 
 Locations:
-+ Spain (Barcelona)
-+ Ukraine (Kyiv)
-+ USA (Dallas)
 + Germany (Frankfurt)
 + Netherlands (Rotterdam)
++ Sweden (Falkenberg)
++ Spain (Barcelona)
++ USA (Dallas)
 + Switzerland (Hunenberg)
-+ Russia (Moscow)
 
 ---
-+ Site: https://fornex.com
++ Site: https://fornex.com | abuse-mailbox: abuse@fornex.com
++ PeeringDB: https://www.peeringdb.com/org/38698
 + Opencollective sponsor: https://opencollective.com/fornex_com
 + Opensource poject: https://github.com/MongoEngine/django-mongoengine
