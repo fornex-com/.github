@@ -4,10 +4,9 @@ Services:
 + Cloud Servers (VPS)
 + Dedicated servers 
 + VPN
-+ Colocation
 + S3
 
-Locations:
+Datacenters:
 + Germany (Frankfurt)
 + Netherlands (Rotterdam)
 + Sweden (Falkenberg)
@@ -15,7 +14,12 @@ Locations:
 + USA (Dallas)
 + Switzerland (Hunenberg)
 
+Network PoP:
+- Equinix FR5
+- Digital Reality FRA5
+
 ---
-+ Site: https://fornex.com | abuse-mailbox: abuse@fornex.com
++ Site: https://fornex.com
++ abuse-mailbox: abuse@fornex.com
 + PeeringDB: https://www.peeringdb.com/org/38698
 + Opencollective sponsor: https://opencollective.com/fornex_com
